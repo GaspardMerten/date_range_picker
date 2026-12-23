@@ -1,3 +1,8 @@
+# Unreleased
+
+- **Breaking**: migrated from `package:flutter/material.dart` (deprecated in Flutter 3.50) to `material_ui`. Requires
+  Flutter 3.47 / Dart 3.13 or newer, and the app must use `material_ui` as well.
+
 # 0.3.0
 
 - Responsive layout: below `mobileLayoutBreakpoint` (default 550px) the picker shows a single month and the quick
