@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/cupertino.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter_date_range_picker/src/models.dart';
 
 /// A controller that handles the logic of the date range picker.
@@ -187,7 +187,7 @@ class RangePickerController {
     return dateIsStart(date) || dateIsEnd(date);
   }
 
-  List<DayModel> retrieveDatesForMonth(final DateTime month) {
+  List<DayModel> retrieveDatesForMonth(DateTime month) {
     // Little hack to get the number of days in the month.
     int daysInMonth = DateTime(
       month.year,
@@ -215,7 +215,7 @@ class RangePickerController {
   }
 
   /// Returns the number of days to skip at the beginning of the month.
-  int retrieveDeltaForMonth(final DateTime month) {
+  int retrieveDeltaForMonth(DateTime month) {
     DateTime firstDayOfMonth = DateTime(month.year, month.month, 1);
     return firstDayOfMonth.weekday % 7;
   }
